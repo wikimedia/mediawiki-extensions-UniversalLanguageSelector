@@ -33,7 +33,7 @@
 		"arc": [
 			"Estrangelo Edessa",
 			"East Syriac Adiabene",
-			"SertoUrhoy"
+			"Serto Urhoy"
 		],
 		"ban-bali": [
 			"Vimala",
@@ -397,7 +397,7 @@
 		"syc": [
 			"Estrangelo Edessa",
 			"East Syriac Adiabene",
-			"SertoUrhoy"
+			"Serto Urhoy"
 		],
 		"syl": [
 			"system",
@@ -799,7 +799,7 @@
 		"Scheherazade": {
 			"woff2": "Scheherazade/Scheherazade-R.woff2?b340b"
 		},
-		"SertoUrhoy": {
+		"Serto Urhoy": {
 			"woff2": "SertoUrhoy/SyrCOMUrhoy.woff2?845a8"
 		},
 		"Shapour": {
