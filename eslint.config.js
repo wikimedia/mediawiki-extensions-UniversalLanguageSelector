@@ -28,7 +28,12 @@ module.exports = defineConfig( [
 		'vendor/',
 
 		// Generated
-		'**/ext.uls.webfonts.repository.js'
+		'**/ext.uls.webfonts.repository.js',
+
+		// Language files written automatically by TranslateWiki
+		'**/i18n/**/*.json',
+		'!**/i18n/**/en.json',
+		'!**/i18n/**/qqq.json'
 	] ),
 
 	// Gruntfile.js, etc.
