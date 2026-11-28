@@ -69,7 +69,9 @@ global.mw = {
 			const defaults = {
 				wgUserLanguage: 'en',
 				wgContentLanguage: 'en',
-				wgULSAcceptLanguageList: []
+				wgULSAcceptLanguageList: [],
+				wgNamespaceNumber: 0,
+				wgContentNamespaces: [ 0 ]
 			};
 			return key in defaults ? defaults[ key ] : null;
 		} )

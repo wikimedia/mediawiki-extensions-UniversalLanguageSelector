@@ -157,6 +157,12 @@
 						<template v-if="hasSearchHits">
 							<!-- Valid language was searched for, but no results were found -->
 							<h3>{{ $i18n( 'ext-uls-unsupported-language-title' ) }}</h3>
+							<p v-if="isContentPage && emptySearchEntrypoints.length !== 0">
+								{{ $i18n( 'ext-uls-empty-state-entrypoint-description' ) }}
+							</p>
+							<p v-else>
+								{{ $i18n( 'ext-uls-unsupported-language-description' ) }}
+							</p>
 							<empty-search-entrypoint
 								v-if="emptySearchEntrypoints.length !== 0"
 								:entrypoints="emptySearchEntrypoints"
@@ -166,9 +172,6 @@
 								:search-query="searchQuery"
 								:search-query-hits="searchQueryHits"
 							></empty-search-entrypoint>
-							<p v-else>
-								{{ $i18n( 'ext-uls-unsupported-language-description' ) }}
-							</p>
 						</template>
 						<template v-else>
 							<!-- No valid search query was entered -->
@@ -179,6 +182,12 @@
 					<div v-else-if="!isSearching" class="uls-rewrite__no-languages">
 						<!-- No language items -->
 						<h3>{{ $i18n( 'ext-uls-no-languages-title' ) }}</h3>
+						<p v-if="isContentPage && emptyLanguageListEntrypoints.length !== 0">
+							{{ $i18n( 'ext-uls-empty-state-entrypoint-description' ) }}
+						</p>
+						<p v-else>
+							{{ $i18n( 'ext-uls-no-languages-description' ) }}
+						</p>
 						<empty-list-entrypoint
 							v-if="emptyLanguageListEntrypoints.length !== 0"
 							:entrypoints="emptyLanguageListEntrypoints"
@@ -186,9 +195,6 @@
 							:preferred-languages="preferredLanguages"
 							:languages="[]"
 						></empty-list-entrypoint>
-						<p v-else>
-							{{ $i18n( 'ext-uls-no-languages-description' ) }}
-						</p>
 					</div>
 				</template>
 			</template>
@@ -1037,6 +1043,10 @@ module.exports = exports = defineComponent( {
 			missingLanguageEntrypoints
 		} = useEntrypoints( props.mode );
 
+		// Offering to translate the page only makes sense in content namespaces (T436535).
+		const isContentPage = ( mw.config.get( 'wgContentNamespaces' ) || [] )
+			.includes( mw.config.get( 'wgNamespaceNumber' ) );
+
 		// Language suggestions for the user, irrespective of what's available in the selector
 		const userLanguageSuggestions = getSuggestedLanguages( previousLanguages );
 
@@ -1133,6 +1143,7 @@ module.exports = exports = defineComponent( {
 			userLanguageSuggestions,
 			emptySearchEntrypoints,
 			missingLanguageEntrypoints,
+			isContentPage,
 
 			// Preferred languages
 			preferredLanguages,

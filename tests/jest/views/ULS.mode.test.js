@@ -145,6 +145,60 @@ describe( 'UniversalLanguageSelector - mode', () => {
 		] );
 	} );
 
+	describe( 'empty state description (T436535)', () => {
+		const translateText = 'ext-uls-empty-state-entrypoint-description';
+		let originalGet;
+
+		beforeEach( () => {
+			originalGet = mw.config.get.getMockImplementation();
+		} );
+
+		afterEach( () => {
+			mw.config.get.mockImplementation( originalGet );
+		} );
+
+		const setNamespace = ( namespace ) => {
+			mw.config.get.mockImplementation( ( key ) => key === 'wgNamespaceNumber' ?
+				namespace : originalGet( key ) );
+		};
+
+		const searchWithNoResults = async () => {
+			wrapper.vm.searchQueryHits = { en: true };
+			wrapper.vm.searchQuery = 'nonexistent';
+			await wrapper.vm.$nextTick();
+		};
+
+		it( 'offers to translate on an empty list in a content namespace', () => {
+			wrapper = createWrapper( { mode: 'content', selectableLanguages: {} } );
+			expect( wrapper.find( '.uls-rewrite__no-languages p' ).text() ).toBe( translateText );
+		} );
+
+		it( 'shows the generic text on an empty list outside content namespaces', () => {
+			setNamespace( 828 );
+			wrapper = createWrapper( { mode: 'content', selectableLanguages: {} } );
+			expect( wrapper.find( '.uls-rewrite__no-languages p' ).text() )
+				.toBe( 'ext-uls-no-languages-description' );
+			// The actions are still shown
+			expect( wrapper.findComponent( EmptyListEntrypoint ).exists() ).toBe( true );
+		} );
+
+		it( 'offers to translate on an empty search in a content namespace', async () => {
+			wrapper = createWrapper( { mode: 'content' } );
+			await searchWithNoResults();
+			expect( wrapper.find( '.uls-rewrite__no-results p' ).text() ).toBe( translateText );
+		} );
+
+		it( 'shows the generic text on an empty search outside content namespaces', async () => {
+			setNamespace( 828 );
+			wrapper = createWrapper( { mode: 'content' } );
+			await searchWithNoResults();
+			expect( wrapper.find( '.uls-rewrite__no-results p' ).text() )
+				.toBe( 'ext-uls-unsupported-language-description' );
+			// The actions are still shown
+			expect( wrapper.findComponent( EmptySearchEntrypoint ).exists() ).toBe( true );
+		} );
+	} );
+
 	it( 'renders quick action trigger when mode is content', () => {
 		wrapper = createWrapper( { mode: 'content' } );
 		expect( wrapper.findComponent( QuickActionTrigger ).exists() ).toBe( true );

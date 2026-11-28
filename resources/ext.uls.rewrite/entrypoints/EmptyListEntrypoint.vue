@@ -1,13 +1,10 @@
 <template>
-	<div>
-		<p>{{ $i18n( 'ext-uls-empty-state-entrypoint-description' ) }}</p>
-		<div class="uls-rewrite__empty-list-entrypoint__actions">
-			<entrypoint-action-button
-				v-for="( action, index ) in actions"
-				:key="index"
-				:action="action"
-			></entrypoint-action-button>
-		</div>
+	<div class="uls-rewrite__empty-list-entrypoint__actions">
+		<entrypoint-action-button
+			v-for="( action, index ) in actions"
+			:key="index"
+			:action="action"
+		></entrypoint-action-button>
 	</div>
 </template>
 

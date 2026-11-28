@@ -11,7 +11,7 @@ describe( 'EmptyListEntrypoint', () => {
 		getConfig: () => config
 	};
 
-	it( 'renders the description paragraph and action buttons', () => {
+	it( 'renders action buttons', () => {
 		const wrapper = shallowMount( EmptyListEntrypoint, {
 			global: {
 				mocks: {
@@ -27,9 +27,6 @@ describe( 'EmptyListEntrypoint', () => {
 				languages: []
 			}
 		} );
-
-		// Verify description is rendered
-		expect( wrapper.find( 'p' ).text() ).toBe( 'ext-uls-empty-state-entrypoint-description' );
 
 		// Verify EntrypointActionButton components are rendered
 		const actionButtons = wrapper.findAllComponents( EntrypointActionButton );
@@ -61,4 +58,5 @@ describe( 'EmptyListEntrypoint', () => {
 		const actionButtons = wrapper.findAllComponents( EntrypointActionButton );
 		expect( actionButtons.length ).toBe( 0 );
 	} );
+
 } );
