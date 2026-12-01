@@ -273,4 +273,79 @@ describe( 'useKeyboardNavigation', () => {
 			expect( highlightedIndex.value ).toBe( -1 );
 		} );
 	} );
+
+	describe( 'languages that cannot be chosen (T443780)', () => {
+		let isDisabled;
+
+		beforeEach( () => {
+			// 'de' and 'it' are preferred languages the page is not available in
+			languages = ref( [ 'de', 'en', 'it', 'fr', 'es' ] );
+			isDisabled = ( code ) => code === 'de' || code === 'it';
+		} );
+
+		it( 'next() skips them and wraps around past them', () => {
+			const { next, highlightedItem } = useKeyboardNavigation(
+				languages, visible, onHighlight, 10, isDisabled
+			);
+
+			const seen = [];
+			for ( let i = 0; i < 5; i++ ) {
+				next();
+				seen.push( highlightedItem.value );
+			}
+			expect( seen ).toEqual( [ 'en', 'fr', 'es', 'en', 'fr' ] );
+			expect( onHighlight ).toHaveBeenCalledTimes( 5 );
+		} );
+
+		it( 'prev() skips them and wraps around past them', () => {
+			const { prev, highlightedItem } = useKeyboardNavigation(
+				languages, visible, onHighlight, 10, isDisabled
+			);
+
+			const seen = [];
+			for ( let i = 0; i < 4; i++ ) {
+				prev();
+				seen.push( highlightedItem.value );
+			}
+			expect( seen ).toEqual( [ 'es', 'fr', 'en', 'es' ] );
+		} );
+
+		it( 'nextPage() and prevPage() stop on the nearest language that can be chosen', () => {
+			const { nextPage, prevPage, setHighlightedItem, highlightedItem } = useKeyboardNavigation(
+				languages, visible, onHighlight, 2, isDisabled
+			);
+
+			setHighlightedItem( 'de' );
+			nextPage(); // 0 + 2 is 'it', so it moves on to 'fr'
+			expect( highlightedItem.value ).toBe( 'fr' );
+
+			prevPage(); // 3 - 2 is 'en'
+			expect( highlightedItem.value ).toBe( 'en' );
+
+			prevPage(); // clamps at 'de', so it goes forward to 'en' again
+			expect( highlightedItem.value ).toBe( 'en' );
+		} );
+
+		it( 'highlightFirst() highlights the first language that can be chosen', () => {
+			const { highlightFirst, highlightedItem } = useKeyboardNavigation(
+				languages, visible, onHighlight, 10, isDisabled
+			);
+
+			highlightFirst();
+			expect( highlightedItem.value ).toBe( 'en' );
+		} );
+
+		it( 'does nothing if no language can be chosen', () => {
+			const { next, prev, nextPage, highlightFirst, highlightedIndex } = useKeyboardNavigation(
+				languages, visible, onHighlight, 10, () => true
+			);
+
+			next();
+			prev();
+			nextPage();
+			highlightFirst();
+			expect( highlightedIndex.value ).toBe( -1 );
+			expect( onHighlight ).not.toHaveBeenCalled();
+		} );
+	} );
 } );

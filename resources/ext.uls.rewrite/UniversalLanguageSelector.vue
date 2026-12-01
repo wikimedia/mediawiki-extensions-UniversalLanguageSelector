@@ -836,7 +836,16 @@ module.exports = exports = defineComponent( {
 			setHighlightedItem,
 			highlightFirst,
 			clearHighlightedItem
-		} = useKeyboardNavigation( combinedLanguages, visible, scrollHighlightedIntoView );
+		} = useKeyboardNavigation(
+			combinedLanguages,
+			visible,
+			scrollHighlightedIntoView,
+			// Default page size
+			undefined,
+			// Preferred languages that the page is not available in are shown, but
+			// cannot be chosen, so the keyboard skips them (T443780)
+			( code ) => unavailableLanguagesSet.value.has( code )
+		);
 
 		// Id of the highlighted option, mirrored into the input's
 		// aria-activedescendant so screen readers track the highlight without
