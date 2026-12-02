@@ -92,7 +92,7 @@
 	"ext-uls-placeholder-search": "جستجوی زبان‌ها",
 	"ext-uls-close-button-label": "بستن",
 	"ext-uls-suggested-languages-title": "{{PLURAL:$1|زبان|زبان‌های}} ترجیحی",
-	"ext-uls-all-languages-title": "{{PLURAL:$1|تمام زبان‌ها}}",
+	"ext-uls-all-languages-title": "{{PLURAL:$1|همهٔ زبان‌ها}}",
 	"ext-uls-search-results-count": "{{PLURAL:$1|زبان}} یافت شد",
 	"ext-uls-search-results-none": "هیچ زبانی یافت نشد",
 	"ext-uls-no-languages-title": "هنوز هیج زبانی موجود نیست",
