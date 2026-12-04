@@ -1,8 +1,10 @@
 {
 	"@metadata": {
 		"authors": [
-			"Christian Yakubu"
+			"Christian Yakubu",
+			"Mashud Abdul-Rahaman"
 		]
 	},
-	"uls-plang-title-languages": "Bula"
+	"uls-plang-title-languages": "Bula",
+	"ext-uls-compact-link-count": "{{PLURAL:$1|n'gaari yini|$1 bobgu}}"
 }

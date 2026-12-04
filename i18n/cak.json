@@ -5,5 +5,5 @@
 		]
 	},
 	"uls-plang-title-languages": "taq ch'ab'äl",
-	"ext-uls-compact-link-count": "{{K'IYIL:$1|jun chik|$1 chik}}"
+	"ext-uls-compact-link-count": "{{PLURAL:$1|jun chik|$1 chik}}"
 }
