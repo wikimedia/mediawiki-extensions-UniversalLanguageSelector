@@ -3,7 +3,8 @@
 		"authors": [
 			"Fierodelveneto",
 			"GatoSelvadego",
-			"Candalua"
+			"Candalua",
+			"Vajotwo"
 		]
 	},
 	"uls-desc": "Fornise ai utenti difarenti modi de sełesionar na lengua e de sistemar łe inpostasion de ła lengua",
@@ -12,6 +13,8 @@
 	"ext-uls-undo-language-tooltip-text": "Lengua canbià da $1",
 	"ext-uls-undo-language-tooltip-text-local": "Łéngua canbiada par sta wiki. Rivarda łe to [[Special:GlobalPreferences|prefarense globałi]] par canbiar ła łéngua de tute łe wiki.",
 	"ext-uls-language-settings-preferences-link": "Altre inpostasion par ła lengua",
+	"uls-betafeature-label": "Łigamenti conpati tra łengue",
+	"uls-betafeature-desc": "Mostra na lista pì curta de łe łengue, soło co cuełe che te interessa de pì.",
 	"ext-uls-display-settings-title": "Inpostasion de vixuałixasion",
 	"ext-uls-display-settings-language-tab": "Lengua",
 	"ext-uls-display-settings-fonts-tab": "Tipi de caratare",
@@ -56,5 +59,21 @@
 	"ext-uls-input-disable-notification-info-interlanguage": "Xe posibiłe ativar in calsiasi momento i strumenti de scritura da łe inpostasion de ła lengua, visin a ła vacheta de łe lengue.",
 	"ext-uls-language-settings-applying": "Drio aplicar...",
 	"ext-uls-compact-link-count": "{{PLURAL:$1|Uno piassè|$1 piassè}}",
-	"ext-uls-compact-language-links-preference": "Dòpara na [[$1|lista scursada de łéngue]], co łe łéngue da ti prefarie."
+	"ext-uls-compact-link-info": "Tute łe łengue (sełesion inisiałe basada su łe sielte pì comun de ti e de altre utense)",
+	"prefs-languages": "Łengue",
+	"ext-uls-compact-language-links-preference": "Dòpara na [[$1|lista scursada de łéngue]], co łe łéngue da ti prefarie.",
+	"ext-uls-compact-no-results": "Sta pàjina no ła xe disponìbiłe inte ła łengua che te ghè sercà.",
+	"ext-uls-setlang-error": "Ghe xe stà un eror durante l'ajornamento de ła to łengua preferìa. Eror: $1",
+	"ext-uls-setlang-unknown-error": "Eror sconosùo",
+	"ext-uls-setlang-message": "El łigamento che te ghè seguìo el ga domandà de mostrar l'interfasa in <strong>$1 ($2)</strong>",
+	"ext-uls-setlang-heading": "Canbiar ła łengua de l'interfasa?",
+	"ext-uls-setlang-accept": "Aceta el canbiamento",
+	"ext-uls-setlang-loading": "In corso de aplicasion...",
+	"ext-uls-setlang-cancel": "No canbiar",
+	"ext-uls-actions-menu-language-settings-item-label": "Vèrzi łe inpostasion de łe łengue",
+	"ext-uls-empty-state-header": "Ancora nissuna łengua",
+	"ext-uls-empty-state-desc": "Par el momento no ghe xe łengue disponìbiłi",
+	"ext-uls-empty-state-header-actions-available": "Ancora nissuna łengua. Xontàrghene na nova?",
+	"ext-uls-empty-state-desc-actions-available": " Rendi disponìbiłi i contegnui in pì łengue.",
+	"ext-uls-add-languages-button-label": "Xonta łengue"
 }

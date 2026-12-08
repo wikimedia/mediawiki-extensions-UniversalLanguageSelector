@@ -1,0 +1,14 @@
+{
+	"@metadata": {
+		"authors": [
+			"Vajotwo"
+		]
+	},
+	"apihelp-ulslocalization-summary": "Otien ła locałizasion de ULS inte ła łengua indicada.",
+	"apihelp-ulslocalization-param-language": "Còdaze de ła łengua.",
+	"apihelp-ulslocalization-example-1": "Otien ła locałizasion in tamil",
+	"apihelp-ulslocalization-example-2": "Otien ła locałizasion in hindi",
+	"apihelp-ulssetlang-summary": "Ajorna ła łengua preferìa de l'interfasa de l'utensa.",
+	"apihelp-ulssetlang-param-languagecode": "El còdaze de ła łengua preferìa.",
+	"apierror-ulssetlang-anon-notallowed": "Łe utense anònime no łe pol canbiar ła łengua de l'interfasa."
+}
