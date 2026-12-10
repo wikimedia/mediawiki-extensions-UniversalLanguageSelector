@@ -65,7 +65,7 @@
 	"ext-uls-compact-link-count": "{{PLURAL:$1|Яшчэ $1}}",
 	"ext-uls-compact-link-info": "Усе мовы (першапачатова выбраны тыя мовы, якія часцей ужываліся Вамі і іншымі)",
 	"prefs-languages": "Мовы",
-	"ext-uls-compact-language-links-preference": "Выкарыстаць [[$1|кампактны спіс моў]] з прыдатнымі для Вас мовамі.",
+	"ext-uls-compact-language-links-preference": "Выкарыстаць [[$1|кампактны спіс моў]] з прыдатнымі для вас мовамі",
 	"ext-uls-compact-no-results": "Гэтая старонка не даступная на мове, якую вы шукалі.",
 	"ext-uls-setlang-error": "Узнікла памылка падчас абнаўлення абранай вамі мовы. Памылка: $1",
 	"ext-uls-setlang-unknown-error": "Невядомая памылка",
