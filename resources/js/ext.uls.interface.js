@@ -800,8 +800,7 @@
 					languageNodesInjected, includeDescriptions
 				);
 				const variantNodes = Array.from( getVariantNodes() );
-				const pageContentLanguage = mw.config.get( 'wgPageContentLanguage' ) ||
-					mw.config.get( 'wgContentLanguage' );
+				const pageContentLanguage = getCurrentLanguageForList();
 				const variantsByLanguage = {};
 				const variantAnnotationsByLanguage = {};
 				if ( variantNodes.length > 0 && pageContentLanguage ) {
@@ -1034,6 +1033,19 @@
 		return languageNodesCache;
 	}
 
+	/**
+	 * Language to highlight in the language list.
+	 *
+	 * @return {string}
+	 */
+	function getCurrentLanguageForList() {
+		// Special pages are rendered in the user language, but their links lead to other wikis.
+		if ( mw.config.get( 'wgNamespaceNumber' ) === -1 ) {
+			return mw.config.get( 'wgContentLanguage' );
+		}
+		return mw.config.get( 'wgPageContentLanguage' ) || mw.config.get( 'wgContentLanguage' );
+	}
+
 	function getVariantNodes() {
 		return document.querySelectorAll( '#p-variants li a' );
 	}
@@ -1046,7 +1058,7 @@
 	 * @return {Array}
 	 */
 	function injectCurrentLanguage( nodes ) {
-		const contentLang = mw.config.get( 'wgPageContentLanguage' ) || mw.config.get( 'wgContentLanguage' );
+		const contentLang = getCurrentLanguageForList();
 
 		if ( contentLang && !nodes.some( ( el ) => el.lang === contentLang ) ) {
 			const syntheticNode = document.createElement( 'a' );
