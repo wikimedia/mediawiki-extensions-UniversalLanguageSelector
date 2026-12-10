@@ -1,0 +1,9 @@
+{
+	"@metadata": {
+		"authors": [
+			"Ibrahim khashrowdi"
+		]
+	},
+	"uls-plang-title-languages": "زُبانان",
+	"ext-uls-compact-link-count": "{{PLURAL:$1|یکّے دگه|$1 دگه}}"
+}
