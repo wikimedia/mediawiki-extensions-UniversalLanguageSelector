@@ -45,6 +45,26 @@
 	}
 
 	/**
+	 * Get user-defined preferred languages used by ULS V2 rewrite.
+	 *
+	 * @return {string[]|undefined} Language codes
+	 */
+	function getPreferredLanguages() {
+		const preferredLanguages = mw.user.options.get( 'mw-preferred-languages' );
+		if ( !preferredLanguages ) {
+			return;
+		}
+
+		try {
+			const parsed = JSON.parse( preferredLanguages );
+			// Valid JSON can still be null or an object
+			return Array.isArray( parsed ) ? parsed : undefined;
+		} catch ( e ) {
+			mw.log.warn( 'ULS:', e );
+		}
+	}
+
+	/**
 	 * Get user-defined assistant languages on wikis with Translate extension.
 	 *
 	 * Where available, they're languages deemed useful by the user.
@@ -229,6 +249,7 @@
 	 */
 	CompactInterlanguageList.prototype.getCompactStrategies = function () {
 		return [
+			getPreferredLanguages,
 			getAssistantLanguages,
 			getPreviousLanguages,
 			getBabelLanguages,
