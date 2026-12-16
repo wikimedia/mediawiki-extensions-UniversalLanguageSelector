@@ -1,7 +1,8 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
 	"uls-plang-title-languages": "زباناں",
@@ -49,5 +50,9 @@
 	"ext-uls-placeholder-search": "زباناں ڳولو",
 	"ext-uls-close-button-label": "بند کرو",
 	"ext-uls-all-languages-title": "ساریاں زباناں",
+	"ext-uls-search-results-count": "{{PLURAL:$1|$1 ٻولی|$1 ٻولیاں}} ملیاں",
+	"ext-uls-search-results-none": "کوئی ٻولی کائنی ملی",
+	"ext-uls-invalid-language-search-title": "ٻولی سنڄاتی کائنی ڳئی",
+	"ext-uls-invalid-language-search-description": "مہربانی کرکے ہجے جانچو۔ تُساں ٻولیاں ناں یا ISO کوڈ نال ڳول سڳدے ہو۔",
 	"ext-uls-open-language-settings": "زبان ترتیباں کھولو"
 }
