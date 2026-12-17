@@ -67,7 +67,7 @@
 	"ext-uls-compact-language-links-preference": "ستاسو اړوند [[$1|د ژبو یو لنډ لړليک]] وکاروئ.",
 	"ext-uls-compact-no-results": "دا مخ په هغه ژبه کې نشته چې تاسو يې لټون کړی.",
 	"ext-uls-setlang-error": "ستاسو د خوښې ژبې تازه کولو پرمهال يوه تېروتنه وشوه. تېروتنه:$1",
-	"ext-uls-setlang-unknown-error": "ناجوته ستونزه",
+	"ext-uls-setlang-unknown-error": "ناپېژانده تېروتنه",
 	"ext-uls-setlang-message": "وېبتړ چې تاسو څارلی وو د دې غوښتنه کوي چې مخبڼه يې <strong>$1 ($2)</strong> کې وښودل شي",
 	"ext-uls-setlang-heading": "مخبڼې ژبه بدله کړي؟",
 	"ext-uls-setlang-accept": "بدلون ومنئ",
