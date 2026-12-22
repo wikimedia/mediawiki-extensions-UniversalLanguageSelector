@@ -16,5 +16,5 @@
 	"apihelp-ulslocalization-example-2": "Saca localizacion de Hindi",
 	"apihelp-ulssetlang-summary": "Hace update con el preferido lenguaje de interfez del usador.",
 	"apihelp-ulssetlang-param-languagecode": "El codigo de lenguaje preferido.",
-	"apierror-ulssetlang-anon-notallowed": "Maga users anonimo hende permitido para cambia con el lenguaje de interfaz."
+	"apierror-ulssetlang-anon-notallowed": "Maga usadores anonimo hende permitido para cambia con el lenguaje de interfaz."
 }
