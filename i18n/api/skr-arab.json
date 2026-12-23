@@ -1,8 +1,15 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
-	"apihelp-ulslocalization-param-language": "زبان دا کوڈ۔"
+	"apihelp-ulslocalization-summary": "ݙتی ڳئی زبان وچ ULS دا مقامی کرݨ گھنو۔",
+	"apihelp-ulslocalization-param-language": "زبان دا کوڈ۔",
+	"apihelp-ulslocalization-example-1": "تامل مقامی کرݨ گھنو",
+	"apihelp-ulslocalization-example-2": "ہندی مقامی کرݨ گھنو",
+	"apihelp-ulssetlang-summary": "ورتݨ آلے دی ترجیحی انٹرفیس زبان تازہ کرو۔",
+	"apihelp-ulssetlang-param-languagecode": "ترجیحی زبان کوڈ۔",
+	"apierror-ulssetlang-anon-notallowed": "گمنام ورتݨ آلےآں کوں انٹرفیس زبان بدلݨ دی اجازت کائنی۔"
 }
