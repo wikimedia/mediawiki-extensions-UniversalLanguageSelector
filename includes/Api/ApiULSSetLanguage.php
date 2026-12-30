@@ -23,7 +23,7 @@ namespace UniversalLanguageSelector\Api;
 use MediaWiki\Api\ApiBase;
 use MediaWiki\Api\ApiMain;
 use MediaWiki\Deferred\DeferredUpdates;
-use MediaWiki\Languages\LanguageNameUtils;
+use MediaWiki\Language\LanguageNameUtils;
 use MediaWiki\User\Options\UserOptionsManager;
 use Wikimedia\ParamValidator\ParamValidator;
 

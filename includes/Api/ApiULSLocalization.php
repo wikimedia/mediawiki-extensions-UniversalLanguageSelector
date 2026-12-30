@@ -24,7 +24,7 @@ use MediaWiki\Api\ApiBase;
 use MediaWiki\Api\ApiFormatBase;
 use MediaWiki\Api\ApiFormatRaw;
 use MediaWiki\Api\ApiMain;
-use MediaWiki\Languages\LanguageNameUtils;
+use MediaWiki\Language\LanguageNameUtils;
 use UniversalLanguageSelector\ULSJsonMessageLoader;
 use Wikimedia\ParamValidator\ParamValidator;
 
