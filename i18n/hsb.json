@@ -61,5 +61,18 @@
 	"ext-uls-setlang-unknown-error": "Njeznaty zmylk",
 	"ext-uls-setlang-heading": "Rěč powjercha změnić?",
 	"ext-uls-setlang-accept": "Změnu přiwzać",
-	"ext-uls-setlang-cancel": "Njezměnić"
+	"ext-uls-setlang-cancel": "Njezměnić",
+	"ext-uls-language-title": "Rěče",
+	"ext-uls-placeholder-search": "Rěč pytać",
+	"ext-uls-close-button-label": "Začinić",
+	"ext-uls-no-languages-title": "Hač dotal žane rěče",
+	"ext-uls-no-languages-description": "Tuchwilu njejsu žane rěče přistupne.",
+	"ext-uls-invalid-language-search-title": "Rěč njeje so spóznała",
+	"ext-uls-invalid-language-search-description": "Prošu přepruwuj prawopis. Móžeš rěče po mjenje abo po ISO-kodźe pytać.",
+	"ext-uls-unsupported-language-title": "Rěč njeje přistupna",
+	"ext-uls-unsupported-language-description": "Rěč, kotruž pytaš, njesteji k dispoziciji.",
+	"ext-uls-open-language-settings": "Rěčne nastajenja wočinić",
+	"ext-uls-open-language-selector": "Wróćo k wuběranju rěče",
+	"ext-uls-missing-languages-panel-title": "Tutu stronu přełožić",
+	"ext-uls-missing-languages-panel-description": "Tuta strona pobrachuje w někotrych rěčach, kotrež snano znaješ. Móžeš ju přełožić."
 }
